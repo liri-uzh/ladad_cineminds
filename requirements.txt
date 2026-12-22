@@ -1,0 +1,10 @@
+pandas==3.1.0
+stanza==1.15.0
+# torch 2.16 cannot load Stanza's model files (old non-zip format, loaded with weights_only=True).
+# Remove this pin when Stanza ships new model files.
+torch<2.16
+presidio_analyzer==2.2.366
+presidio_anonymizer==2.2.366
+nbformat==5.11.1
+nbconvert==7.17.2
+ipykernel==7.4.0   # to open the notebook version of a deck in Jupyter

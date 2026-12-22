@@ -1,0 +1,105 @@
+# sent_id = 0
+1	Good	good	ADJ	JJ	Degree=Pos	2	amod	_	ner=O
+2	day	day	NOUN	NN	Number=Sing	0	root	_	SpaceAfter=No|ner=O
+3	,	,	PUNCT	,	_	2	punct	_	SpacesAfter=\n\n|ner=O
+
+# sent_id = 1
+1	On	on	ADP	IN	_	3	case	_	ner=O
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	ner=O
+3	envelope	envelope	NOUN	NN	Number=Sing	14	obl	_	ner=O
+4	of	of	ADP	IN	_	7	case	_	ner=O
+5	your	your	PRON	PRP$	Case=Gen|Person=2|Poss=Yes|PronType=Prs	7	nmod:poss	_	ner=O
+6	last	last	ADJ	JJ	Degree=Pos	7	amod	_	ner=O
+7	invoice	invoice	NOUN	NN	Number=Sing	3	nmod	_	SpaceAfter=No|ner=O
+8	,	,	PUNCT	,	_	3	punct	_	ner=O
+9	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	11	nmod:poss	_	ner=O
+10	AHV	AHV	PROPN	NNP	Number=Sing	11	compound	_	ner=O
+11	number	number	NOUN	NN	Number=Sing	14	nsubj:pass	_	ner=O
+12	<AHV_NUMBER>	<AHV_NUMBER>	NUM	CD	NumForm=Digit|NumType=Card	11	flat	_	ner=O
+13	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	14	aux:pass	_	ner=O
+14	printed	print	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No|ner=O
+15	,	,	PUNCT	,	_	20	punct	_	ner=O
+16	right	right	ADV	RB	Degree=Pos	20	advmod	_	ner=O
+17	under	under	ADP	IN	_	20	case	_	ner=O
+18	“	"	PUNCT	``	_	20	punct	_	SpaceAfter=No|ner=O
+19	Ms.	Ms.	PROPN	NNP	Number=Sing	20	nmod:desc	_	ner=O
+20	<PERSON>	<PERSON>	PROPN	NNP	Number=Sing	14	obl	_	SpaceAfter=No|ner=S-PERSON
+21	.	.	PUNCT	.	_	20	punct	_	SpaceAfter=No|ner=O
+22	”	"	PUNCT	''	_	20	punct	_	ner=O
+
+# sent_id = 2
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	ner=O
+2	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	cop	_	ner=O
+3	<PERSON>	<PERSON>	PROPN	NNP	Number=Sing	0	root	_	ner=B-PERSON
+4	<PERSON>	<PERSON>	PROPN	NNP	Number=Sing	3	flat	_	SpaceAfter=No|ner=E-PERSON
+5	,	,	PUNCT	,	_	8	punct	_	ner=O
+6	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	ner=O
+7	only	only	ADJ	JJ	Degree=Pos	8	amod	_	ner=O
+8	midwife	midwife	NOUN	NN	Number=Sing	3	appos	_	ner=O
+9	in	in	ADP	IN	_	10	case	_	ner=O
+10	Grindelwald	Grindelwald	PROPN	NNP	Number=Sing	8	nmod	_	SpaceAfter=No|ner=S-GPE
+11	,	,	PUNCT	,	_	15	punct	_	ner=O
+12	and	and	CCONJ	CC	_	15	cc	_	ner=O
+13	everyone	everyone	PRON	NN	Number=Sing|PronType=Tot	15	nsubj	_	ner=O
+14	here	here	ADV	RB	PronType=Dem	13	advmod	_	ner=O
+15	reads	read	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	ner=O
+16	everything	everything	PRON	NN	Number=Sing|PronType=Tot	15	obj	_	SpaceAfter=No|ner=O
+17	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n\n|ner=O
+
+# sent_id = 3
+1	Please	please	INTJ	UH	_	2	discourse	_	ner=O
+2	send	send	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	ner=O
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	ner=O
+4	invoice	invoice	NOUN	NN	Number=Sing	2	obj	_	ner=O
+5	in	in	ADP	IN	_	7	case	_	ner=O
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	ner=O
+7	future	future	NOUN	NN	Number=Sing	2	obl	_	ner=O
+8	via	via	ADP	IN	_	9	case	_	ner=O
+9	email	email	NOUN	NN	Number=Sing	2	obl	_	ner=O
+10	to	to	ADP	IN	_	11	case	_	ner=O
+11	<EMAIL_ADDRESS>	<EMAIL_ADDRESS>	PROPN	ADD	Number=Sing	2	obl	_	ner=O
+12	and	and	CCONJ	CC	_	13	cc	_	ner=O
+13	debit	debit	VERB	VB	Mood=Imp|VerbForm=Fin	2	conj	_	ner=O
+14	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	ner=O
+15	amount	amount	NOUN	NN	Number=Sing	13	obj	_	ner=O
+16	from	from	ADP	IN	_	18	case	_	ner=O
+17	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	18	nmod:poss	_	ner=O
+18	account	account	NOUN	NN	Number=Sing	15	nmod	_	ner=O
+19	at	at	ADP	IN	_	21	case	_	ner=O
+20	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	ner=O
+21	Kantonalbank	Kantonalbank	PROPN	NNP	Number=Sing	13	obl	_	ner=S-FAC
+22	(	(	PUNCT	-LRB-	_	23	punct	_	SpaceAfter=No|ner=O
+23	IBAN	IBAN	PROPN	NNP	Number=Sing	21	appos	_	ner=O
+24	<IBAN_CODE>	<IBAN_CODE>	PROPN	NNP	Number=Sing	23	flat	_	ner=O
+25	<IBAN_CODE>	<IBAN_CODE>	NUM	CD	NumForm=Digit|NumType=Card	23	flat	_	ner=O
+26	<IBAN_CODE>	<IBAN_CODE>	NUM	CD	NumForm=Digit|NumType=Card	23	nmod:unmarked	_	ner=O
+27	<IBAN_CODE>	<IBAN_CODE>	NUM	CD	NumForm=Digit|NumType=Card	23	flat	_	ner=O
+28	<IBAN_CODE>	<IBAN_CODE>	NUM	CD	NumForm=Digit|NumType=Card	23	flat	_	ner=O
+29	<IBAN_CODE>	<IBAN_CODE>	NUM	CD	NumForm=Digit|NumType=Card	23	flat	_	SpaceAfter=No|ner=O
+30	)	)	PUNCT	-RRB-	_	23	punct	_	SpaceAfter=No|ner=O
+31	.	.	PUNCT	.	_	2	punct	_	ner=O
+
+# sent_id = 4
+1	If	if	SCONJ	IN	_	3	mark	_	ner=O
+2	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	3	nsubj	_	ner=O
+3	have	have	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	9	advcl	_	ner=O
+4	any	any	DET	DT	PronType=Ind	5	det	_	ner=O
+5	questions	question	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No|ner=O
+6	,	,	PUNCT	,	_	3	punct	_	ner=O
+7	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	9	nsubj	_	ner=O
+8	can	can	AUX	MD	VerbForm=Fin	9	aux	_	ner=O
+9	reach	reach	VERB	VB	VerbForm=Inf	0	root	_	ner=O
+10	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	9	obj	_	ner=O
+11	at	at	ADP	IN	_	12	case	_	ner=O
+12	<PHONE_NUMBER>	<PHONE_NUMBER>	NUM	CD	NumForm=Digit|NumType=Card	9	obl	_	ner=S-CARDINAL
+13	<PHONE_NUMBER>	<PHONE_NUMBER>	NUM	CD	NumForm=Digit|NumType=Card	12	flat	_	ner=O
+14	<PHONE_NUMBER>	<PHONE_NUMBER>	NUM	CD	NumForm=Digit|NumType=Card	12	flat	_	ner=O
+15	<PHONE_NUMBER>	<PHONE_NUMBER>	NUM	CD	NumForm=Digit|NumType=Card	12	flat	_	SpaceAfter=No|ner=S-CARDINAL
+16	.	.	PUNCT	.	_	9	punct	_	SpacesAfter=\n\n|ner=O
+
+# sent_id = 5
+1	Kind	kind	ADJ	JJ	Degree=Pos	2	amod	_	ner=O
+2	regards	regards	NOUN	NNS	Number=Ptan	0	root	_	SpaceAfter=No|ner=O
+3	,	,	PUNCT	,	_	4	punct	_	SpacesAfter=\n|ner=O
+4	<PERSON>	<PERSON>	PROPN	NNP	Abbr=Yes|Number=Sing	2	vocative	_	ner=B-PERSON
+5	<PERSON>	<PERSON>	PROPN	NNP	Number=Sing	4	flat	_	SpaceAfter=No|ner=E-PERSON

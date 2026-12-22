@@ -1,0 +1,111 @@
+# text = Good day,
+# sent_id = 0
+1	Good	good	ADJ	JJ	Degree=Pos	2	amod	_	start_char=0|end_char=4|ner=O
+2	day	day	NOUN	NN	Number=Sing	0	root	_	SpaceAfter=No|start_char=5|end_char=8|ner=O
+3	,	,	PUNCT	,	_	2	punct	_	SpacesAfter=\n\n|start_char=8|end_char=9|ner=O
+
+# text = On the envelope of your last invoice, my AHV number 756.1234.5678.97 was printed, right under “Ms. Hostettler.”
+# sent_id = 1
+1	On	on	ADP	IN	_	3	case	_	start_char=11|end_char=13|ner=O
+2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	_	start_char=14|end_char=17|ner=O
+3	envelope	envelope	NOUN	NN	Number=Sing	14	obl	_	start_char=18|end_char=26|ner=O
+4	of	of	ADP	IN	_	7	case	_	start_char=27|end_char=29|ner=O
+5	your	your	PRON	PRP$	Case=Gen|Person=2|Poss=Yes|PronType=Prs	7	nmod:poss	_	start_char=30|end_char=34|ner=O
+6	last	last	ADJ	JJ	Degree=Pos	7	amod	_	start_char=35|end_char=39|ner=O
+7	invoice	invoice	NOUN	NN	Number=Sing	3	nmod	_	SpaceAfter=No|start_char=40|end_char=47|ner=O
+8	,	,	PUNCT	,	_	3	punct	_	start_char=47|end_char=48|ner=O
+9	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	11	nmod:poss	_	start_char=49|end_char=51|ner=O
+10	AHV	AHV	PROPN	NNP	Number=Sing	11	compound	_	start_char=52|end_char=55|ner=O
+11	number	number	NOUN	NN	Number=Sing	14	nsubj:pass	_	start_char=56|end_char=62|ner=O
+12	756.1234.5678.97	756.1234.5678.97	NUM	CD	NumForm=Digit|NumType=Card	11	flat	_	start_char=63|end_char=79|ner=O|anon=<AHV_NUMBER>
+13	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	14	aux:pass	_	start_char=80|end_char=83|ner=O
+14	printed	print	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No|start_char=84|end_char=91|ner=O
+15	,	,	PUNCT	,	_	20	punct	_	start_char=91|end_char=92|ner=O
+16	right	right	ADV	RB	Degree=Pos	20	advmod	_	start_char=93|end_char=98|ner=O
+17	under	under	ADP	IN	_	20	case	_	start_char=99|end_char=104|ner=O
+18	“	"	PUNCT	``	_	20	punct	_	SpaceAfter=No|start_char=105|end_char=106|ner=O
+19	Ms.	Ms.	PROPN	NNP	Number=Sing	20	nmod:desc	_	start_char=106|end_char=109|ner=O
+20	Hostettler	Hostettler	PROPN	NNP	Number=Sing	14	obl	_	SpaceAfter=No|start_char=110|end_char=120|ner=S-PERSON|anon=<PERSON>
+21	.	.	PUNCT	.	_	20	punct	_	SpaceAfter=No|start_char=120|end_char=121|ner=O
+22	”	"	PUNCT	''	_	20	punct	_	start_char=121|end_char=122|ner=O
+
+# text = I am Marlene Hostettler, the only midwife in Grindelwald, and everyone here reads everything.
+# sent_id = 2
+1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	start_char=123|end_char=124|ner=O
+2	am	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	cop	_	start_char=125|end_char=127|ner=O
+3	Marlene	Marlene	PROPN	NNP	Number=Sing	0	root	_	start_char=128|end_char=135|ner=B-PERSON|anon=<PERSON>
+4	Hostettler	Hostettler	PROPN	NNP	Number=Sing	3	flat	_	SpaceAfter=No|start_char=136|end_char=146|ner=E-PERSON|anon=<PERSON>
+5	,	,	PUNCT	,	_	8	punct	_	start_char=146|end_char=147|ner=O
+6	the	the	DET	DT	Definite=Def|PronType=Art	8	det	_	start_char=148|end_char=151|ner=O
+7	only	only	ADJ	JJ	Degree=Pos	8	amod	_	start_char=152|end_char=156|ner=O
+8	midwife	midwife	NOUN	NN	Number=Sing	3	appos	_	start_char=157|end_char=164|ner=O
+9	in	in	ADP	IN	_	10	case	_	start_char=165|end_char=167|ner=O
+10	Grindelwald	Grindelwald	PROPN	NNP	Number=Sing	8	nmod	_	SpaceAfter=No|start_char=168|end_char=179|ner=S-GPE
+11	,	,	PUNCT	,	_	15	punct	_	start_char=179|end_char=180|ner=O
+12	and	and	CCONJ	CC	_	15	cc	_	start_char=181|end_char=184|ner=O
+13	everyone	everyone	PRON	NN	Number=Sing|PronType=Tot	15	nsubj	_	start_char=185|end_char=193|ner=O
+14	here	here	ADV	RB	PronType=Dem	13	advmod	_	start_char=194|end_char=198|ner=O
+15	reads	read	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	start_char=199|end_char=204|ner=O
+16	everything	everything	PRON	NN	Number=Sing|PronType=Tot	15	obj	_	SpaceAfter=No|start_char=205|end_char=215|ner=O
+17	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n\n|start_char=215|end_char=216|ner=O
+
+# text = Please send the invoice in the future via email to m.host@gmail.com and debit the amount from my account at the Kantonalbank (IBAN CH93 0076 2011 6238 5295 7).
+# sent_id = 3
+1	Please	please	INTJ	UH	_	2	discourse	_	start_char=218|end_char=224|ner=O
+2	send	send	VERB	VB	Mood=Imp|VerbForm=Fin	0	root	_	start_char=225|end_char=229|ner=O
+3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	_	start_char=230|end_char=233|ner=O
+4	invoice	invoice	NOUN	NN	Number=Sing	2	obj	_	start_char=234|end_char=241|ner=O
+5	in	in	ADP	IN	_	7	case	_	start_char=242|end_char=244|ner=O
+6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	_	start_char=245|end_char=248|ner=O
+7	future	future	NOUN	NN	Number=Sing	2	obl	_	start_char=249|end_char=255|ner=O
+8	via	via	ADP	IN	_	9	case	_	start_char=256|end_char=259|ner=O
+9	email	email	NOUN	NN	Number=Sing	2	obl	_	start_char=260|end_char=265|ner=O
+10	to	to	ADP	IN	_	11	case	_	start_char=266|end_char=268|ner=O
+11	m.host@gmail.com	m.host@gmail.com	PROPN	ADD	Number=Sing	2	obl	_	start_char=269|end_char=285|ner=O|anon=<EMAIL_ADDRESS>
+12	and	and	CCONJ	CC	_	13	cc	_	start_char=286|end_char=289|ner=O
+13	debit	debit	VERB	VB	Mood=Imp|VerbForm=Fin	2	conj	_	start_char=290|end_char=295|ner=O
+14	the	the	DET	DT	Definite=Def|PronType=Art	15	det	_	start_char=296|end_char=299|ner=O
+15	amount	amount	NOUN	NN	Number=Sing	13	obj	_	start_char=300|end_char=306|ner=O
+16	from	from	ADP	IN	_	18	case	_	start_char=307|end_char=311|ner=O
+17	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	18	nmod:poss	_	start_char=312|end_char=314|ner=O
+18	account	account	NOUN	NN	Number=Sing	15	nmod	_	start_char=315|end_char=322|ner=O
+19	at	at	ADP	IN	_	21	case	_	start_char=323|end_char=325|ner=O
+20	the	the	DET	DT	Definite=Def|PronType=Art	21	det	_	start_char=326|end_char=329|ner=O
+21	Kantonalbank	Kantonalbank	PROPN	NNP	Number=Sing	13	obl	_	start_char=330|end_char=342|ner=S-FAC
+22	(	(	PUNCT	-LRB-	_	23	punct	_	SpaceAfter=No|start_char=343|end_char=344|ner=O
+23	IBAN	IBAN	PROPN	NNP	Number=Sing	21	appos	_	start_char=344|end_char=348|ner=O
+24	CH93	CH93	PROPN	NNP	Number=Sing	23	flat	_	start_char=349|end_char=353|ner=O|anon=<IBAN_CODE>
+25	0076	0076	NUM	CD	NumForm=Digit|NumType=Card	23	flat	_	start_char=354|end_char=358|ner=O|anon=<IBAN_CODE>
+26	2011	2011	NUM	CD	NumForm=Digit|NumType=Card	23	nmod:unmarked	_	start_char=359|end_char=363|ner=O|anon=<IBAN_CODE>
+27	6238	6238	NUM	CD	NumForm=Digit|NumType=Card	23	flat	_	start_char=364|end_char=368|ner=O|anon=<IBAN_CODE>
+28	5295	5295	NUM	CD	NumForm=Digit|NumType=Card	23	flat	_	start_char=369|end_char=373|ner=O|anon=<IBAN_CODE>
+29	7	7	NUM	CD	NumForm=Digit|NumType=Card	23	flat	_	SpaceAfter=No|start_char=374|end_char=375|ner=O|anon=<IBAN_CODE>
+30	)	)	PUNCT	-RRB-	_	23	punct	_	SpaceAfter=No|start_char=375|end_char=376|ner=O
+31	.	.	PUNCT	.	_	2	punct	_	start_char=376|end_char=377|ner=O
+
+# text = If you have any questions, you can reach me at 079 555 12 34.
+# sent_id = 4
+1	If	if	SCONJ	IN	_	3	mark	_	start_char=378|end_char=380|ner=O
+2	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	3	nsubj	_	start_char=381|end_char=384|ner=O
+3	have	have	VERB	VBP	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	9	advcl	_	start_char=385|end_char=389|ner=O
+4	any	any	DET	DT	PronType=Ind	5	det	_	start_char=390|end_char=393|ner=O
+5	questions	question	NOUN	NNS	Number=Plur	3	obj	_	SpaceAfter=No|start_char=394|end_char=403|ner=O
+6	,	,	PUNCT	,	_	3	punct	_	start_char=403|end_char=404|ner=O
+7	you	you	PRON	PRP	Case=Nom|Person=2|PronType=Prs	9	nsubj	_	start_char=405|end_char=408|ner=O
+8	can	can	AUX	MD	VerbForm=Fin	9	aux	_	start_char=409|end_char=412|ner=O
+9	reach	reach	VERB	VB	VerbForm=Inf	0	root	_	start_char=413|end_char=418|ner=O
+10	me	I	PRON	PRP	Case=Acc|Number=Sing|Person=1|PronType=Prs	9	obj	_	start_char=419|end_char=421|ner=O
+11	at	at	ADP	IN	_	12	case	_	start_char=422|end_char=424|ner=O
+12	079	079	NUM	CD	NumForm=Digit|NumType=Card	9	obl	_	start_char=425|end_char=428|ner=S-CARDINAL|anon=<PHONE_NUMBER>
+13	555	555	NUM	CD	NumForm=Digit|NumType=Card	12	flat	_	start_char=429|end_char=432|ner=O|anon=<PHONE_NUMBER>
+14	12	12	NUM	CD	NumForm=Digit|NumType=Card	12	flat	_	start_char=433|end_char=435|ner=O|anon=<PHONE_NUMBER>
+15	34	34	NUM	CD	NumForm=Digit|NumType=Card	12	flat	_	SpaceAfter=No|start_char=436|end_char=438|ner=S-CARDINAL|anon=<PHONE_NUMBER>
+16	.	.	PUNCT	.	_	9	punct	_	SpacesAfter=\n\n|start_char=438|end_char=439|ner=O
+
+# text = Kind regards, M. Hostettler
+# sent_id = 5
+1	Kind	kind	ADJ	JJ	Degree=Pos	2	amod	_	start_char=441|end_char=445|ner=O
+2	regards	regards	NOUN	NNS	Number=Ptan	0	root	_	SpaceAfter=No|start_char=446|end_char=453|ner=O
+3	,	,	PUNCT	,	_	4	punct	_	SpacesAfter=\n|start_char=453|end_char=454|ner=O
+4	M.	M.	PROPN	NNP	Abbr=Yes|Number=Sing	2	vocative	_	start_char=455|end_char=457|ner=B-PERSON|anon=<PERSON>
+5	Hostettler	Hostettler	PROPN	NNP	Number=Sing	4	flat	_	SpaceAfter=No|start_char=458|end_char=468|ner=E-PERSON|anon=<PERSON>
