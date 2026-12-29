@@ -8,3 +8,18 @@ presidio_anonymizer==2.2.366
 nbformat==5.11.1
 nbconvert==7.17.2
 ipykernel==7.4.0   # to open the notebook version of a deck in Jupyter
+
+# video_to_transcript.ipynb
+faster-whisper==1.2.1
+pyannote.audio==4.2.0
+imageio-ffmpeg==0.8.2
+
+# transcript_summary_llm.ipynb (also needs the Ollama app: https://ollama.com)
+ollama==0.6.5
+
+# transcript_keywords.ipynb and transcript_topics.ipynb
+keybert==0.9.0
+bertopic==0.17.4
+sentence-transformers==6.3.0
+spacy==3.8.21
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
