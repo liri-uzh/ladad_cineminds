@@ -1,0 +1,173 @@
+{
+  "transcript": "Actors_on_Actors_144_Actors_on_Actors_Ethan_Hawke_and_Kiera_Knightley_Full_Video.json",
+  "video": "Actors on Actors - 144 - Actors on Actors- Ethan Hawke and Kiera Knightley - Full Video.mp4",
+  "tool": "KeyBERT",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "candidates": "noun phrases from spaCy en_core_web_sm",
+  "settings": {
+    "use_mmr": true,
+    "diversity": 0.5,
+    "max_tokens_per_part": 254
+  },
+  "keywords": [
+    {
+      "keyword": "improvisation",
+      "score": 0.339
+    },
+    {
+      "keyword": "exactly movie",
+      "score": 0.296
+    },
+    {
+      "keyword": "aging",
+      "score": 0.248
+    },
+    {
+      "keyword": "12 little scripts",
+      "score": 0.248
+    },
+    {
+      "keyword": "dead poets society",
+      "score": 0.233
+    },
+    {
+      "keyword": "texas filmmakers hall",
+      "score": 0.231
+    },
+    {
+      "keyword": "rick",
+      "score": 0.228
+    },
+    {
+      "keyword": "good ones",
+      "score": 0.17
+    },
+    {
+      "keyword": "autistic scale",
+      "score": 0.168
+    },
+    {
+      "keyword": "working relationship",
+      "score": 0.123
+    }
+  ],
+  "parts": [
+    {
+      "start": 10.96,
+      "end": 74.86,
+      "keywords": [
+        "robin williams",
+        "dead poets society",
+        "role",
+        "barbaric yawp",
+        "weird high"
+      ]
+    },
+    {
+      "start": 74.86,
+      "end": 122.44,
+      "keywords": [
+        "character",
+        "daddy",
+        "twinkly blue -eyed",
+        "peter o toole",
+        "dinner table"
+      ]
+    },
+    {
+      "start": 122.44,
+      "end": 179.6,
+      "keywords": [
+        "confidence",
+        "reviews",
+        "bad ones",
+        "policies",
+        "awesome wife"
+      ]
+    },
+    {
+      "start": 179.6,
+      "end": 229.32,
+      "keywords": [
+        "worst review",
+        "good ones",
+        "aging",
+        "hairdresser",
+        "swags"
+      ]
+    },
+    {
+      "start": 229.32,
+      "end": 286.56,
+      "keywords": [
+        "peter o",
+        "texas filmmakers hall",
+        "thick skin",
+        "bed",
+        "reality bites"
+      ]
+    },
+    {
+      "start": 286.8,
+      "end": 342.2,
+      "keywords": [
+        "actors",
+        "autistic scale",
+        "alan turing biopic",
+        "perseverance",
+        "spacey element"
+      ]
+    },
+    {
+      "start": 342.46,
+      "end": 391.72,
+      "keywords": [
+        "relationship",
+        "dyslexic",
+        "slightly spacey quality",
+        "richard linklater",
+        "impossible question"
+      ]
+    },
+    {
+      "start": 391.8,
+      "end": 443.08,
+      "keywords": [
+        "rick movies",
+        "godfather",
+        "boyhood",
+        "audience",
+        "wizard"
+      ]
+    },
+    {
+      "start": 443.22,
+      "end": 517.84,
+      "keywords": [
+        "improvisation",
+        "film directors",
+        "rick",
+        "script",
+        "working relationship"
+      ]
+    },
+    {
+      "start": 517.84,
+      "end": 583.02,
+      "keywords": [
+        "film role",
+        "12 little scripts",
+        "portrait",
+        "dad",
+        "year"
+      ]
+    },
+    {
+      "start": 583.02,
+      "end": 597.5,
+      "keywords": [
+        "limp"
+      ]
+    }
+  ]
+}

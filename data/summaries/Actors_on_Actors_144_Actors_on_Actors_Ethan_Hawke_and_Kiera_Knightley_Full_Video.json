@@ -1,0 +1,26 @@
+{
+  "transcript": "Actors_on_Actors_144_Actors_on_Actors_Ethan_Hawke_and_Kiera_Knightley_Full_Video.json",
+  "video": "Actors on Actors - 144 - Actors on Actors- Ethan Hawke and Kiera Knightley - Full Video.mp4",
+  "tool": "Ollama",
+  "model": "gemma3:4b",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 5120
+  },
+  "system": "You summarise transcripts of conversations. Use only what is said in the transcript. Do not add facts from your own knowledge. After each point, give the time from the transcript in square brackets, like [12:05].",
+  "part_minutes": 5,
+  "parts": [
+    {
+      "start": 10.96,
+      "end": 315.68,
+      "summary": "Here's a summary of the conversation, broken down into 7 bullet points:\n\n*   [00:10] Speaker_00 asks Speaker_01 about the first role where they felt like a true actor.\n*   [00:23] Speaker_01 describes a scene from \"Dead Poets Society\" where they improvised a poem for Robin Williams, feeling a mix of sadness and excitement.\n*   [00:47] The scene was particularly nerve-wracking because all of Speaker_01’s friends were present, adding pressure to perform.\n*   [01:04] Speaker_01 recalls a memorable experience with Peter O’Toole when they were 12, watching him intently at a dinner table, feeling inspired by his talent.\n*   [01:24] Speaker_00 and Speaker_01 discuss the challenges of reading reviews, with Speaker_00 stating they avoid them entirely, fearing only negative feedback.\n*   [01:56] Speaker_01 recounts a humiliating experience where young women commented on their aging appearance after they passed by them in a hotel.\n*   [04:58] Speaker_00 is currently filming \"The Imitation Game\" with Benedict Cumberbatch, playing Joan Clark."
+    },
+    {
+      "start": 315.94,
+      "end": 597.5,
+      "summary": "Here’s a summary of the conversation, broken down into 7 bullet points:\n\n*   [05:15] Speaker_01 finds it difficult for actors to convincingly portray intelligence.\n*   [05:38] Speaker_00 reveals they are dyslexic, having been diagnosed as a child, and believes this impacts their work.\n*   [05:49] Speaker_00 describes how their dyslexia colors their perception of characters and the world.\n*   [06:21] Speaker_01 asks about their relationship with Richard Linklater, noting it’s been a long collaboration.\n*   [06:27] Speaker_01 confirms they have worked with Linklater for eight films.\n*   [07:10] Speaker_01 describes Linklater’s films as “ordinary” and focused on allowing the audience to recognize relatable moments.\n*   [08:11] Speaker_01 recounts how Linklater initially conceived of a film about a young boy’s development, which ultimately became the film currently in theaters, highlighting the evolution of the project over time."
+    }
+  ],
+  "text": "Here’s a summary of the entire conversation in 7-8 bullet points:\n\n*   Speaker_00 inquired about Speaker_01’s first experience feeling like a true actor [00:10].\n*   Speaker_01 described an intense, nerve-wracking scene from “Dead Poets Society” involving improvisation and a poem for Robin Williams, with friends present [00:23].\n*   Speaker_01 recalled a formative experience at age 12, being deeply inspired by Peter O’Toole’s talent [01:04].\n*   The conversation touched on the difficulties of dealing with reviews, with Speaker_00 avoiding them due to fear of negative feedback [01:56], and Speaker_01 sharing a humiliating experience regarding aging comments [01:56].\n*   Speaker_01 expressed a challenge with actors portraying intelligence convincingly [05:15].\n*   Speaker_00 revealed a diagnosis of dyslexia as a child and how it impacts their perception of characters and the world [05:38, 05:49].\n*   Speaker_01 detailed a long-standing collaboration with director Richard Linklater, spanning eight films [06:21, 06:27, 08:11].\n*   Speaker_01 described Linklater’s films as “ordinary” and focused on relatable moments, noting the evolution of a project from a boy’s development story [07:10]. [08:11]"
+}
